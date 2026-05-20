@@ -1,3 +1,4 @@
+// 課題用の修正テスト
 #include <stdio.h>
 #include <stdbool.h>
 
