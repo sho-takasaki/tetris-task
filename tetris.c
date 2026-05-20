@@ -1,4 +1,5 @@
 // 課題用の修正テスト
+// Issue #1 に対応する境界チェック処理を追加
 #include <stdio.h>
 #include <stdbool.h>
 
